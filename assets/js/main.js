@@ -153,6 +153,23 @@
     const params = new URLSearchParams(window.location.search);
     const selected = params.get('formacao');
     if(selected && [...trainingSelect.options].some(option => option.value === selected)) trainingSelect.value = selected;
+    // Pedido personalizado de UFCD/UC: campos mostrados apenas ao selecionar Outra.
+    const customFields = document.getElementById('custom-training-fields');
+    if (customFields) {
+      const courseInput = document.getElementById('specific-training');
+      const audienceInput = document.getElementById('requested-audience');
+      const requested = params.get('pedido');
+      const audience = params.get('perfil');
+      if (requested && courseInput) courseInput.value = requested.slice(0, 140);
+      if (audience && audienceInput && [...audienceInput.options].some(o => o.value === audience)) audienceInput.value = audience;
+      const refreshCustom = () => {
+        const visible = trainingSelect.value === 'Outra';
+        customFields.hidden = !visible;
+        customFields.querySelectorAll('input,select').forEach(field => { field.disabled = !visible; });
+      };
+      trainingSelect.addEventListener('change', refreshCustom);
+      refreshCustom();
+    }
   }
   // FAQ usa <details>: acessível por teclado mesmo sem JavaScript.
   document.querySelectorAll('[data-faq]').forEach(container => {
