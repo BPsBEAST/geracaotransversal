@@ -11,10 +11,10 @@
   <link rel="stylesheet" href="../assets/css/main.css?v=20261127-1">
   <link rel="stylesheet" href="../assets/css/components.css">
   <link rel="stylesheet" href="../assets/css/responsive.css">
-  <link rel="stylesheet" href="../assets/css/dgert-catalog.css">
+  <link rel="stylesheet" href="../assets/css/dgert-catalog.css?v=20261203-v19">
   <script src="../assets/js/data.js" defer></script>
   <script src="../assets/js/components.js" defer></script>
-  <script src="../assets/js/dgert-catalog.js" defer></script>
+  <script src="../assets/js/dgert-catalog.js?v=20261203-v19" defer></script>
   <script src="../assets/js/main.js" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_PT">
@@ -39,9 +39,9 @@
           <div class="dgert-hero-copy">
             <span class="tag"><span class="tag-dot"></span> FORMAÇÃO PROFISSIONAL</span>
             <h1 id="dgert-title">Invista em si.<br><span class="text-red">Transforme o futuro.</span></h1>
-            <p>Descubra as nossas <strong>UFCD individuais</strong> e um percurso de formação completo em <strong>Técnico Auxiliar de Saúde, com estágio incluído.</strong></p>
+            <p>Explore os nossos cursos DGERT em destaque, incluindo <strong>UFCD individuais</strong> e o percurso completo de <strong>Técnico Auxiliar de Saúde, com estágio incluído</strong>. Para outras formações, fazemos propostas à medida.</p>
             <div class="btn-row">
-              <a href="#catalogo-dgert" class="btn btn-primary">Explorar cursos <span aria-hidden="true">↗</span></a>
+              <a href="#catalogo-dgert" class="btn btn-primary">Ver mais vendidos <span aria-hidden="true">↗</span></a>
               <a href="../contactos.html?formacao=Formação%20DGERT" class="btn btn-outline">Pedir informações</a>
             </div>
             <div class="dgert-hero-trust"><img src="../assets/images/institucional/logo-dgert-catalogo.webp" alt="Logótipo da DGERT — Direção-Geral do Emprego e das Relações de Trabalho" width="120" height="84"><span><strong>Entidade formadora certificada</strong><small>Certificação DGERT n.º 4365/2022</small></span></div>
@@ -74,9 +74,9 @@
       <div class="container">
         <div class="section-heading">
           <div class="section-intro">
-            <span class="eyebrow">O NOSSO CATÁLOGO</span>
-            <h2 id="dgert-catalog-title">Escolha o seu próximo passo.</h2>
-            <p>Veja as UFCD em destaque e o curso completo com estágio. Para outras UFCD e UC das áreas DGERT 729, 762 e 861, contacte a nossa equipa.</p>
+            <span class="eyebrow">FORMAÇÕES EM DESTAQUE · MOODLE</span>
+            <h2 id="dgert-catalog-title">Os nossos <span class="text-red">mais vendidos.</span></h2>
+            <p>Descubra os cursos e UFCD que destacamos na nossa oferta. Para confirmar vagas, preços, modalidade e condições de inscrição, contacte a equipa. Também organizamos outras UFCD e UC mediante pedido.</p>
           </div>
         </div>
         <div class="dgert-catalog-toolbar">
@@ -91,10 +91,39 @@
             <input id="dgert-search" type="search" autocomplete="off" placeholder="Pesquisar curso ou código…">
           </label>
         </div>
-        <div class="dgert-catalog-meta"><span id="dgert-results" aria-live="polite">A carregar cursos…</span><span>Seleção de cursos · Outras UFCD e UC sob consulta</span></div>
+        <div class="dgert-catalog-meta"><span id="dgert-results" aria-live="polite">A carregar cursos…</span><span>Cursos em destaque · Disponibilidade sob consulta</span></div>
         <div class="dgert-items" id="dgert-catalog" aria-label="Cursos e unidades de formação disponíveis"></div>
         <p id="dgert-empty" class="dgert-no-results" hidden>Não encontrámos cursos com esses critérios. Experimente outra palavra ou selecione “Todos”.</p>
         <noscript><p class="detail-banner">Curso completo: Técnico Auxiliar de Saúde (estágio incluído). UFCD: 3550, 6575, 6574, 3549, 3564, 3538 e 6571. Para informações, contacte +351 910 919 728.</p></noscript>
+      </div>
+    </section>
+
+
+    <section class="section dgert-custom-section" id="formacao-a-medida" aria-labelledby="dgert-custom-title">
+      <div class="container">
+        <div class="dgert-custom-panel reveal">
+          <div class="dgert-custom-copy">
+            <span class="dgert-custom-eyebrow">FORMAÇÃO À SUA MEDIDA</span>
+            <h2 id="dgert-custom-title">Não encontrou a formação <em>que procura?</em></h2>
+            <p>Podemos preparar <strong>UFCD e UC das áreas certificadas DGERT</strong> de acordo com as suas necessidades, quer seja particular, empresa ou organização.</p>
+            <div class="dgert-custom-areas" aria-label="Áreas de formação certificadas">
+              <span>729 · Saúde</span><span>762 · Trabalho Social e Orientação</span><span>861 · Proteção de Pessoas e Bens</span>
+            </div>
+            <p class="dgert-custom-note">Analisamos o seu pedido e confirmamos condições, disponibilidade e possibilidade de formação online através do Moodle.</p>
+          </div>
+          <form action="../contactos.html" method="get" class="dgert-custom-form" aria-label="Pedido de formação personalizada">
+            <input type="hidden" name="formacao" value="Outra">
+            <span class="dgert-custom-form-label">PEDIDO PERSONALIZADO</span><h3>Que formação procura?</h3>
+            <label for="dgert-request-name">UFCD, UC ou tema da formação</label>
+            <input type="text" id="dgert-request-name" name="pedido" placeholder="Ex.: UFCD 0404 ou um tema específico" maxlength="140" required>
+            <label for="dgert-request-audience">Pedido para</label>
+            <select id="dgert-request-audience" name="perfil">
+              <option value="Particular">Particular</option><option value="Empresa">Empresa</option><option value="Associação ou organização">Associação ou organização</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Solicitar formação <span aria-hidden="true">↗</span></button>
+            <p>Será encaminhado para o formulário de contacto para concluir o pedido.</p>
+          </form>
+        </div>
       </div>
     </section>
 
@@ -132,7 +161,7 @@
 
     <section class="section-sm">
       <div class="container">
-        <div class="cta-panel"><div><span class="dgert-cta-eyebrow">VAMOS FALAR?</span><h2>A formação certa começa com uma conversa.</h2><p>Conte-nos que competências pretende desenvolver. Ajudamos a escolher o curso ou a UFCD mais adequada.</p></div><a class="btn btn-white" href="../contactos.html?formacao=Formação%20DGERT">Pedir informações <span aria-hidden="true">→</span></a></div>
+        <div class="cta-panel"><div><span class="dgert-cta-eyebrow">VAMOS FALAR?</span><h2>Pronto para dar o próximo passo?</h2><p>Peça informações sobre um dos cursos em destaque ou solicite uma formação ajustada às suas necessidades.</p></div><a class="btn btn-white" href="#formacao-a-medida">Pedir formação à medida <span aria-hidden="true">→</span></a></div>
       </div>
     </section>
   </main>
