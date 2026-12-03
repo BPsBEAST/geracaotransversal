@@ -172,7 +172,5 @@
 .dgert-custom-form input:focus-visible,.dgert-custom-form select:focus-visible{border-color:var(--red);box-shadow:0 0 0 3px #f8dddd}
 .dgert-custom-form .btn{width:100%;justify-content:center;margin-top:16px}
 .dgert-custom-form>p{font-size:.73rem;line-height:1.6;color:#7a7d80;margin:2px 0 0;text-align:center}
-.custom-training-fields{background:#fffafa;border:1px solid #edd8d8;border-radius:13px;padding:18px 18px 4px;margin:0 0 22px}
-.custom-training-fields[hidden]{display:none!important}
 @media(max-width:850px){.dgert-custom-section{padding:70px 0}.dgert-custom-panel{grid-template-columns:1fr;padding:32px;gap:26px}}
 @media(max-width:540px){.dgert-custom-section{padding:48px 0}.dgert-custom-panel{padding:23px;border-radius:19px}.dgert-custom-form{padding:22px;border-radius:15px}.dgert-custom-copy h2{font-size:clamp(2rem,9vw,2.7rem)}}
