@@ -264,3 +264,7 @@ h1,h2,h3,h4,p{margin-top:0}h1,h2,h3,h4{line-height:1.12;letter-spacing:-.045em}h
 .dgert-learning-brand p{font-size:.82rem;line-height:1.7;margin:10px 0 0;max-width:255px}
 @media(max-width:900px){.dgert-learning-panel{grid-template-columns:1fr;gap:28px;padding:33px}.dgert-learning-brand{padding:26px}}
 @media(max-width:560px){.dgert-learning-panel{padding:23px;gap:23px}.dgert-learning-copy h3{font-size:clamp(1.95rem,8vw,2.4rem)}.dgert-learning-brand{padding:19px}.dgert-home-promo{padding:21px}.dgert-home-promo-content{align-items:flex-start;gap:14px}.dgert-home-promo-icon{flex-basis:58px;width:58px;height:58px}.dgert-home-promo-icon img{width:46px;height:46px}.dgert-home-promo .btn{width:100%}}
+
+/* Formulário de pedido de UFCD/UC à medida */
+.custom-training-fields{background:#fffafa;border:1px solid #edd8d8;border-radius:13px;padding:18px 18px 4px;margin:0 0 22px}
+.custom-training-fields[hidden]{display:none!important}
