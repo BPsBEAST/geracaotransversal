@@ -42,7 +42,7 @@
             <ul class="dgert-feature-list">${features}</ul>
             <div class="dgert-card-foot">
               <span>Programa e condições sob consulta</span>
-              <a class="btn btn-primary" href="${link}" aria-label="Pedir informações sobre ${title}">Pedir informações <span aria-hidden="true">→</span></a>
+              <a class="btn btn-primary" href="${link}" aria-label="Pedir inscrição ou informações sobre ${title}">Pedir inscrição <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </article>`;
@@ -59,7 +59,7 @@
         <p>${escapeHTML(course.summary || "Formação individual para aprofundar competências nesta área.")}</p>
         <div class="dgert-ufcd-bottom">
           <span>Condições sob consulta</span>
-          <a class="dgert-card-link" href="${link}" aria-label="Pedir informações sobre ${title}">Saber mais <span aria-hidden="true">↗</span></a>
+          <a class="dgert-card-link" href="${link}" aria-label="Pedir inscrição ou informações sobre ${title}">Quero esta formação <span aria-hidden="true">↗</span></a>
         </div>
       </article>`;
   }
